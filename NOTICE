@@ -1,0 +1,8 @@
+dsh-skin-soviet-constructivism
+
+This package is a standalone distribution of the "Soviet Constructivism" skin
+(skin id `soviet-constructivism`) for the DeepSeek Harness Web GUI.
+
+Source of record: https://github.com/deepseek-ai/deepseek-harness
+(packages/client/ui-skin-soviet-constructivism). The skin and this distribution
+are licensed under the MIT License (see LICENSE). Copyright (c) 2026 DeepSeek.
